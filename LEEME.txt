@@ -3,7 +3,7 @@ CV VIRTUAL · JEAN FRANCO MOGGARTOFF
 ARCHIVOS
 - index.html  -> LA WEB COMPLETA (obligatorio, debe llamarse exactamente así; la foto ya está incrustada)
 - Jean-Franco-Moggartoff.vcf -> tarjeta de contacto (opcional, para compartir por otros medios)
-- foto-jean-franco-corregida.jpg -> tu foto corregida (opcional, para LinkedIn o CV)
+- foto-jean-franco-corregida.jpg -> tu foto (opcional, para LinkedIn o CV; NO afecta a la web, porque la foto ya está dentro de index.html)
 
 PASOS PARA PUBLICAR EN GITHUB PAGES
 1. Entra a github.com con la cuenta jfmoggartoff-cloud y pulsa New repository.
