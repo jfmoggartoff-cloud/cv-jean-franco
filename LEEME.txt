@@ -1,0 +1,16 @@
+CV VIRTUAL · JEAN FRANCO MOGGARTOFF
+
+ARCHIVOS
+- index.html  -> LA WEB COMPLETA (obligatorio, debe llamarse exactamente así; la foto ya está incrustada)
+- Jean-Franco-Moggartoff.vcf -> tarjeta de contacto (opcional, para compartir por otros medios)
+- foto-jean-franco-corregida.jpg -> tu foto corregida (opcional, para LinkedIn o CV)
+
+PASOS PARA PUBLICAR EN GITHUB PAGES
+1. Entra a github.com con la cuenta jfmoggartoff-cloud y pulsa New repository.
+2. Nombre: cv-jean-franco · Public · Create repository.
+3. En el repositorio: Add file > Upload files. Arrastra el CONTENIDO de la carpeta
+   (index.html, el .vcf y el .jpg), no la carpeta. Pulsa Commit changes.
+4. Settings > Pages > Build and deployment > Source: Deploy from a branch.
+   Branch: main · Folder: /(root) · Save.
+5. Espera 1 o 2 minutos. Tu web quedará en:
+   https://jfmoggartoff-cloud.github.io/cv-jean-franco/
