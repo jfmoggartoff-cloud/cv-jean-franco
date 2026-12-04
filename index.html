@@ -22,7 +22,7 @@ nav a.lg{padding:0 10px;background:none;color:var(--tx);display:flex}nav a.lg:ho
 .lg svg{width:34px;height:28px;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 .btn.amb{background:var(--amb);color:#0B2A3A;border:0}
 .bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:60}
-nav{position:fixed;top:3px;left:0;right:0;z-index:50;display:flex;gap:6px;align-items:center;justify-content:center;padding:10px 12px;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--bd);overflow-x:auto}
+nav{position:fixed;top:3px;left:0;right:0;z-index:50;display:flex;gap:6px;align-items:center;justify-content:center;padding:10px 12px;backdrop-filter:blur(12px);background:rgba(246,244,239,.82);border-bottom:1px solid var(--bd);overflow-x:auto}
 nav a{text-decoration:none;font-size:.85rem;padding:5px 12px;border-radius:99px;color:var(--mu);white-space:nowrap}
 nav a:hover,nav a.on{background:var(--ac);color:var(--on)}
 #th{border:1px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:99px;padding:4px 10px;cursor:pointer}
@@ -52,7 +52,7 @@ h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-backgroun
 #sk h3{margin:0 0 6px}#sk p{margin:0;color:var(--mu)}
 .tl{position:relative;padding-left:28px;border-left:2px solid var(--bd);margin-left:8px}
 .job{position:relative;background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:22px;margin-bottom:22px;box-shadow:var(--sh)}
-.job:before{content:"";position:absolute;left:-39px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 5px color-mix(in srgb,var(--ac) 25%,transparent)}
+.job:before{content:"";position:absolute;left:-39px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 5px rgba(11,42,58,.25)}
 .job h3{margin:0}.job .m{color:var(--ac);font-size:.88rem;font-weight:600}
 .job ul{padding-left:18px;margin:10px 0 0;color:var(--mu)}.job li{margin:5px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
@@ -63,7 +63,7 @@ h1 span{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-backgroun
 .card ul{padding-left:18px;margin:0 0 14px;font-size:.9rem}.card li{margin:3px 0}
 .card .btns{margin-top:auto}.card .btn{padding:8px 14px;font-size:.85rem}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px;font-size:.82rem}
-.ba div{border-radius:10px;padding:8px 10px}.ba .b{background:color-mix(in srgb,#ef4444 12%,transparent)}.ba .a{background:color-mix(in srgb,#10b981 15%,transparent)}
+.ba div{border-radius:10px;padding:8px 10px}.ba .b{background:rgba(239,68,68,.12)}.ba .a{background:rgba(16,185,129,.15)}
 #md{position:fixed;inset:0;background:rgba(5,8,20,.8);z-index:80;display:none;flex-direction:column;padding:max(12px,env(safe-area-inset-top,0px)) 12px max(12px,env(safe-area-inset-bottom,0px))}
 #md.open{display:flex}#md .h{display:flex;gap:10px;justify-content:space-between;align-items:center;color:#fff;padding:6px 4px}
 #md iframe{flex:1;width:100%;border:0;border-radius:14px;background:#fff}
@@ -76,7 +76,7 @@ footer{margin-top:60px;text-align:center;padding:50px 20px 56px;background:var(-
 footer a.btn{margin:4px}
 .hx{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}
 .hx svg{width:100%;height:auto;overflow:visible}
-.hp{fill:color-mix(in srgb,var(--ac) 5%,transparent);stroke:var(--bd);stroke-width:2}
+.hp{fill:rgba(11,42,58,.05);stroke:var(--bd);stroke-width:2}
 .hl line{stroke:var(--bd);stroke-width:1.5;stroke-dasharray:4 5}
 .ct{fill:var(--ac)}.ctx{fill:var(--on);font:700 15px Sora,Inter,sans-serif}
 .nd{cursor:pointer;outline:none}.nd .bg{fill:var(--cd);stroke:var(--bd);stroke-width:2;transition:.3s}
@@ -119,11 +119,17 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:600;color:var(--ac);fon
 .btn.amb2{background:var(--ac);color:var(--on);border:0}
 .ct{max-width:900px;margin:auto;display:grid;grid-template-columns:230px 1fr;gap:40px;align-items:center;text-align:left}
 .cb h2{margin:0 0 6px;font-size:clamp(1.8rem,4vw,2.6rem)}.cb .sub.fs{margin:0 0 20px}.cb p{margin:6px 0 0}
-.cbt{display:flex;flex-wrap:wrap;gap:12px}.cbt .btn{text-align:center}
+.cbt{display:flex;flex-wrap:wrap;gap:12px}.cbt .btn{text-align:center;flex:1 1 auto;min-width:150px}
 .avw{display:flex;justify-content:center;align-items:center;position:relative;height:230px}
 .avw:before{content:"";position:absolute;width:224px;height:224px;border-radius:50%;border:2px dashed #2EC4A6;animation:rot 24s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
 .av{margin:0;width:180px;height:180px;box-shadow:0 0 0 6px var(--bg2),0 0 0 8px #2EC4A6,var(--sh)}
 @media(max-width:700px){.ct{grid-template-columns:1fr;gap:18px;text-align:center}.avw{height:196px}.avw:before{width:190px;height:190px}.av{width:152px;height:152px}.cbt{flex-direction:column}.cbt .btn{width:100%}.cb .sub.fs{margin:0 auto 18px}}
+.btn.mint{background:#2EC4A6;color:#0B2A3A;border:0}
+#cs{position:fixed;left:16px;bottom:16px;max-width:410px;z-index:70;background:#0B2A3A;color:#F6F4EF;border-radius:16px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.35);font-size:.88rem}#cs p{margin:0 0 12px;color:#cfd8dc}#cs b{color:#2EC4A6}#cs .btn{padding:8px 16px;font-size:.85rem;margin-right:8px}
+#rb{background:#0B2A3A;color:#F6F4EF;padding:38px 6vw;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-bottom:6px solid #2EC4A6}#rb>div{max-width:720px}#rb h3{margin:6px 0;font-size:1.5rem}#rb p{margin:0;color:#aebbc3}#rb #rbm{color:#2EC4A6;margin-top:8px;min-height:1.4em;font-size:.88rem}#rb .tag{color:#2EC4A6}#rb .btn{font-size:1rem;padding:14px 26px}
+.cap nav,.cap #cg,.cap #cs,.cap .bar{display:none!important}.cap .rv{opacity:1!important;transform:none!important}.cap .lt{opacity:1!important;animation:none!important}.cap h2 em,.cap h1>span{background:none!important;-webkit-text-fill-color:currentColor!important;color:#2EC4A6!important;animation:none!important}.cap .b2 i{width:var(--w)!important}
+@media(max-width:700px){#cs{left:10px;right:10px;max-width:none}#rb .btn{width:100%}}
+.legal{font-size:.78rem;color:var(--mu);margin:14px 2px 0}details[open]>ul{animation:dd .45s ease}@keyframes dd{from{opacity:0;transform:translateY(-8px)}}
 @media(min-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}.vals{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.tl{max-width:900px;margin-left:auto;margin-right:auto}.sub{font-size:1.05rem}.kpi{padding:24px 26px}.kpi strong{font-size:2.6rem}.card{padding:26px}.job{padding:26px}section{padding-top:84px;padding-bottom:30px}}
 @media(min-width:1400px){section,.hero>div{max-width:1240px}}
 @media(max-width:640px){nav{justify-content:flex-start}.job:before{left:-37px}}
@@ -156,7 +162,8 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:600;color:var(--ac);fon
 <div class="kpi rv"><strong data-n="700" data-p="+" data-s="">0</strong><small>Reuniones 1:1 con inversionistas · 4 proyectos, 27 eventos</small></div>
 <div class="kpi rv"><strong data-n="25" data-p="" data-s="">0</strong><small>Pagos cerrados · derechos de participación adquiridos</small></div>
 <div class="kpi rv"><strong data-n="40" data-p="+" data-s="%">0</strong><small>Interacción en contenidos B2B y gestión del pipeline CRM</small></div>
-</div></section>
+</div>
+<p class="legal rv">Cifras al cierre de septiembre 2026.</p></section>
 
 <div class="mq" aria-hidden="true"><div>HubSpot<b>◆</b>Marketing B2B<b>◆</b>CRM<b>◆</b>Generación de demanda<b>◆</b>Campañas con KPIs<b>◆</b>Power BI<b>◆</b>IA aplicada<b>◆</b>Contenidos<b>◆</b></div></div>
 <section id="skills">
@@ -237,10 +244,13 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:600;color:var(--ac);fon
 <p class="sub fs">Tu marketing medido en negocios. Empecemos por tu primer objetivo.</p>
 <div class="cbt"><button class="btn amb2" id="sv">Guardar contacto</button>
 <a class="btn p" href="mailto:jfmoggartoff@gmail.com">jfmoggartoff@gmail.com</a>
-<a class="btn" href="tel:+51990500581">+51 990 500 581</a></div>
+<a class="btn" href="tel:+51990500581">+51 990 500 581</a>
+<a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/jean-franco-moggartoff-herrera/">LinkedIn</a></div>
 <p id="vs" data-nt="1" style="color:var(--ac);min-height:1.5em;font-size:.9rem"></p>
 <p style="color:var(--mu)">Lima, Perú</p></div></div>
 </footer>
+<aside id="rb"><div><span class="tag">Medición en vivo</span><h3>Tu sesión, medida en tiempo real</h3><p>Esta web registró tu recorrido con fines didácticos para demostrar mis conocimientos en analítica y optimización web. Descarga tu reporte personalizado: mapa de calor, origen del tráfico, clics y prueba A/B.</p><p id="rbm"></p></div><button class="btn mint" id="rbtn">Descargar mi reporte (PDF)</button></aside>
+<div id="cs" role="dialog" aria-label="Medición" style="display:block"><p><b>Medición de tu visita.</b> Esta web registra de forma anónima tu origen, clics, scroll y recorrido del cursor, y tu ciudad aproximada, solo para generar tu reporte personalizado.</p><button class="btn mint" id="cy">Aceptar</button><button class="btn" id="cn">No, gracias</button></div>
 
 
 <script>
@@ -324,6 +334,119 @@ var TR={"Inicio": "Home", "Impacto": "Impact", "Aptitudes": "Skills", "Trayector
 TR['Guardar contacto']='Save contact';
 $$('sv').onclick=function(){var en=LG=='en',v='BEGIN:VCARD\r\nVERSION:3.0\r\nN:Moggartoff Herrera;Jean Franco;;;\r\nFN:Jean Franco Moggartoff Herrera\r\nTITLE:'+(en?'Digital Marketing Specialist':'Especialista en Marketing Digital')+'\r\nTEL;TYPE=CELL:+51990500581\r\nEMAIL:jfmoggartoff@gmail.com\r\nADR;TYPE=WORK:;;;Lima;;;Per\u00fa\r\nEND:VCARD',m=$$('vs'),f=null;try{f=new File([v],'Jean-Franco-Moggartoff.vcf',{type:'text/vcard'})}catch(e){}
 (f&&navigator.canShare&&navigator.canShare({files:[f]})?navigator.share({files:[f],title:'Jean Franco Moggartoff'}):Promise.reject()).catch(function(e){if(e&&e.name=='AbortError')throw e;try{var u=URL.createObjectURL(new Blob([v],{type:'text/vcard'})),A=document.createElement('a');A.href=u;A.download='Jean-Franco-Moggartoff.vcf';document.body.appendChild(A);A.click();A.remove();m.textContent=en?'Contact file downloaded.':'Archivo de contacto descargado.';return}catch(x){}var t='Jean Franco Moggartoff Herrera\n+51 990 500 581\njfmoggartoff@gmail.com\nLima, Per\u00fa';return(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){m.textContent=en?'Details copied. Paste them into a new contact.':'Datos copiados. P\u00e9galos en un contacto nuevo.'})}).catch(function(e){if(!e||e.name!='AbortError')m.textContent=en?'Tap the number or the email above to save them.':'Toca el n\u00famero o el correo de arriba para guardarlos.'})};
+Object.assign(TR,{"Medición en vivo": "Live measurement", "Tu sesión, medida en tiempo real": "Your session, measured in real time", "Esta web registró tu recorrido con fines didácticos para demostrar mis conocimientos en analítica y optimización web. Descarga tu reporte personalizado: mapa de calor, origen del tráfico, clics y prueba A/B.": "This site recorded your visit for educational purposes, to demonstrate my knowledge of web analytics and optimization. Download your personalized report: heat map, traffic source, clicks and A/B test.", "Descargar mi reporte (PDF)": "Download my report (PDF)", "Medición de tu visita.": "Measuring your visit.", "Esta web registra de forma anónima tu origen, clics, scroll y recorrido del cursor, y tu ciudad aproximada, solo para generar tu reporte personalizado.": "This site anonymously records your source, clicks, scrolling and cursor path, plus your approximate city, only to generate your personalized report.", "Aceptar": "Accept", "No, gracias": "No, thanks", "Ya viste mi CV. Aquí está la evidencia en vivo.": "You have seen my CV. Here is the live evidence.", "Marketing digital B2B que convierte interés en conversaciones.": "B2B digital marketing that turns interest into conversations.", "Gracias por tu tiempo. Estos son mis resultados.": "Thank you for your time. These are my results.", "Tu marketing, medido en negocios.": "Your marketing, measured in business.", "Ver resultados medibles": "See measurable results"});
+
+(function(){if(window.__trk)return;window.__trk=1;
+var $=function(i){return document.getElementById(i)},R=function(a,b){return LG=='en'?b:a},T0=Date.now(),Q=new URLSearchParams(location.search),UA=navigator.userAgent,H=document.documentElement;
+var ST={on:false,pts:[],cl:{},sec:{},sc:0,dep:0,act:0,last:Date.now(),ctaT:null,geo:null,tk:0,vis:1};
+function LS(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function SS(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+function origin(){var h='';try{h=new URL(document.referrer).hostname.replace(/^www\./,'')}catch(e){}
+var s=(Q.get('utm_source')||'').toLowerCase(),m=(Q.get('utm_medium')||'').toLowerCase(),c=Q.get('utm_campaign')||'-';
+var o={canal:'Directo',tipo:'Directo',fuente:s||'-',medio:m||'-',camp:c,ref:h||'-',pdf:false};
+var paid=/cpc|ppc|paid|display|cpm/.test(m)||Q.get('gclid')||Q.get('msclkid')||Q.get('ttclid');
+var x=(s+' '+h).toLowerCase(),soc=/linkedin|lnkd/.test(x)?'LinkedIn':/whatsapp|wa\.me/.test(x)?'WhatsApp':/instagram/.test(x)?'Instagram':/facebook|fb\.com|fbclid/.test(x)?'Facebook':/twitter|t\.co|x\.com/.test(x)?'X (Twitter)':/tiktok/.test(x)?'TikTok':/youtube|youtu\.be/.test(x)?'YouTube':'';
+if(s=='cv_pdf'||m=='pdf'){o.canal='CV en PDF';o.pdf=true;o.fuente='cv_pdf'}
+else if(paid){o.tipo='Pagado';o.canal=Q.get('gclid')?'Google Ads':Q.get('msclkid')?'Microsoft Ads':Q.get('ttclid')?'TikTok Ads':soc?soc+' Ads':(s||'Publicidad pagada')}
+else if(/mail|newsletter|mailing/.test(m+' '+s)||/mail\.google|outlook|mail\.yahoo/.test(h)){o.tipo='Marketing directo';o.canal='Correo (mailing)'}
+else if(/sms|push|notif/.test(m+' '+s)){o.tipo='Marketing directo';o.canal=/sms/.test(m+s)?'SMS':'Notificación push'}
+else if(soc){o.tipo='Orgánico';o.canal='Social: '+soc}
+else if(/google|bing|duckduckgo|yahoo|ecosia/.test(h)){o.tipo='Orgánico';o.canal='Buscador'}
+else if(h&&h.indexOf(location.hostname)<0){o.tipo='Orgánico';o.canal='Referido: '+h}
+var ia=/Instagram/.test(UA)?'Instagram':/FBAN|FBAV/.test(UA)?'Facebook':/LinkedInApp/.test(UA)?'LinkedIn':'';
+if(ia&&o.canal=='Directo'){o.tipo='Orgánico';o.canal='Social: '+ia+' (app)'}
+return o}
+function dev(){var mob=/Mobi|Android|iPhone/i.test(UA)||(matchMedia('(pointer:coarse)').matches&&innerWidth<900);
+return{mob:mob,vp:innerWidth+' x '+innerHeight,so:/Windows/.test(UA)?'Windows':/Android/.test(UA)?'Android':/iPhone|iPad/.test(UA)?'iOS':/Mac OS/.test(UA)?'macOS':/Linux/.test(UA)?'Linux':'-',nav:/Edg/.test(UA)?'Edge':/OPR/.test(UA)?'Opera':/Chrome|CriOS/.test(UA)?'Chrome':/Firefox|FxiOS/.test(UA)?'Firefox':/Safari/.test(UA)?'Safari':'-'}}
+var O=origin(),D=dev();
+/* A/B + mensajes clave */
+var V=SS('ab');if(!V){V=Math.random()<.5?'A':'B';SS('ab',V)}
+var MK=O.pdf?['cv','Ya viste mi CV. Aquí está la evidencia en vivo.']:/LinkedIn/.test(O.canal)?['li','Marketing digital B2B que convierte interés en conversaciones.']:O.tipo=='Marketing directo'?['ml','Gracias por tu tiempo. Estos son mis resultados.']:D.mob?['mv','Tu marketing, medido en negocios.']:['df','Tu marketing medido en negocios.'];
+var cta=document.querySelector('.hero .btn.amb'),mb=document.querySelector('.hero .sub b');
+if(mb&&mb.firstChild)mb.firstChild.nodeValue=MK[1];
+if(cta){cta.id='cta';if(V=='B'){cta.className='btn mint';cta.firstChild.nodeValue='Ver resultados medibles'}}
+var CTAL=V=='A'?'Ver mis proyectos con IA':'Ver resultados medibles';
+/* consentimiento */
+function on(){ST.on=true;LS('cvc','1');var n=+(LS('cvv')||0)+1;LS('cvv',String(n));ST.ret=n>1;try{fetch('https://ipwho.is/').then(function(r){return r.json()}).then(function(j){if(j&&j.success!==false)ST.geo=[j.city,j.region,j.country].filter(Boolean).join(', ')}).catch(function(){})}catch(e){}}
+var cs=$('cs');if(LS('cvc')=='1'){on();cs.style.display='none'}else if(LS('cvc')=='0'){cs.style.display='none'}
+$('cy').onclick=function(){cs.style.display='none';on();$('rbm').textContent=R('Medición activada. Recorre la web y vuelve aquí para descargar tu reporte.','Measurement on. Browse the site and come back here to download your report.')};
+$('cn').onclick=function(){cs.style.display='none';LS('cvc','0')};
+['rbm','cs'].forEach(function(i){$(i).setAttribute('data-nt',1)});
+/* captura de eventos */
+function pt(x,y,w,r){ST.pts.push([x/H.clientWidth,y,w,r]);if(ST.pts.length>7000)ST.pts.splice(0,1500)}
+var lm=0;addEventListener('pointermove',function(e){if(!ST.on)return;var n=Date.now();if(n-lm<90)return;lm=n;ST.last=n;pt(e.pageX,e.pageY,1,34)},{passive:true});
+addEventListener('touchstart',function(e){if(ST.on&&e.touches[0]){ST.last=Date.now();pt(e.touches[0].pageX,e.touches[0].pageY,2,44)}},{passive:true});
+var CR=[['a[href^="mailto:"]','Correo'],['a[href^="tel:"]','Llamada'],['#sv','Guardar contacto'],['a[href*="linkedin.com/in"]','LinkedIn'],['a[href*="presentacion_herramientas"]','Presentación de herramientas'],['#cta','CTA principal']];
+document.addEventListener('click',function(e){if(!ST.on)return;var t=e.target;if(t.closest&&t.closest('#cs,#rb'))return;var lb=null,cr=false,pj=t.closest('.card a.btn');ST.last=Date.now();
+if(pj){lb='Proyecto: '+pj.closest('.card').querySelector('h3').textContent;cr=true}else{for(var i=0;i<CR.length;i++)if(t.closest(CR[i][0])){lb=CR[i][1];cr=true;break}}
+if(!lb){var q=function(x){return t.closest&&t.closest(x)},tx=function(z,n){return((z&&z.textContent)||'').replace(/\s+/g,' ').trim().slice(0,n||32)},el;
+if(el=q('.chip'))lb='Aptitud: '+tx(el);else if(el=q('.nd'))lb='Atributo: '+(el.getAttribute('aria-label')||'');else if(el=q('.tc'))lb='Herramienta: '+tx(el);else if(el=q('.tb'))lb='Grupo de herramientas: '+tx(el);else if(el=q('.tg'))lb='Etiqueta de trayectoria: '+tx(el);else if(el=q('.kpi'))lb='Cifra: '+tx(el.querySelector('small'),30);else if(el=q('.job'))lb='Etapa: '+tx(el.querySelector('h3'),34);else if(el=q('summary'))lb='Ver funciones';else if(q('#th'))lb='Cambio de tema';else if(q('#lg'))lb='Cambio de idioma';else if(el=q('nav a'))lb='Menú: '+tx(el);else if(el=q('.card'))lb='Tarjeta: '+tx(el.querySelector('h3'));else if(el=q('section'))lb='Zona: '+e.id;else lb='Otras áreas'}
+var o=ST.cl[lb]||(ST.cl[lb]={n:0,c:cr});o.n++;if(lb=='CTA principal'&&ST.ctaT==null)ST.ctaT=(Date.now()-T0)/1000;pt(e.pageX,e.pageY,6,46)},true);
+var st=null;addEventListener('scroll',function(){if(!ST.on)return;ST.last=Date.now();if(!st)ST.sc++;clearTimeout(st);st=setTimeout(function(){st=null},300);ST.dep=Math.max(ST.dep,(H.scrollTop+innerHeight)/H.scrollHeight)},{passive:true});
+var SEC=['inicio','impacto','skills','exp','proyectos','valores','formacion','contacto'];
+setInterval(function(){if(!ST.on||document.hidden)return;var n=Date.now();if(n-ST.last<20000)ST.act+=.5;var mid=innerHeight/2;
+for(var i=0;i<SEC.length;i++){var el=$(SEC[i]);if(!el)continue;var r=el.getBoundingClientRect();if(r.top<=mid&&r.bottom>=mid){ST.sec[SEC[i]]=(ST.sec[SEC[i]]||0)+.5;break}}
+if(++ST.tk%2==0&&n-ST.last<20000)pt(H.clientWidth/2,scrollY+mid,.6,70)},500);
+/* analisis */
+var SN={inicio:['Inicio','Home'],impacto:['Resultados','Results'],skills:['Aptitudes','Skills'],exp:['Trayectoria','Career'],proyectos:['Proyectos con IA','AI projects'],valores:['Atributos','Attributes'],formacion:['Formación y herramientas','Education & tools'],contacto:['Contacto','Contact']};
+var CL={'Correo':'Email','Llamada':'Phone call','Guardar contacto':'Save contact','CTA principal':'Main CTA','Presentación de herramientas':'Tools presentation'};
+function lc(l){return LG=='en'?(CL[l]||l.replace(/^Proyecto:/,'Project:').replace(/^Zona:/,'Area:').replace(/^Aptitud:/,'Skill:').replace(/^Atributo:/,'Attribute:').replace(/^Herramienta:/,'Tool:').replace(/^Cifra:/,'Figure:').replace(/^Etapa:/,'Stage:').replace(/^Menú:/,'Menu:').replace(/^Tarjeta:/,'Card:')):l}
+function fm(s){s=Math.round(s);return Math.floor(s/60)+'m '+(s%60)+'s'}
+function lead(){var c=ST.cl,pj=0,ct=0;Object.keys(c).forEach(function(k){if(!c[k].c)return;if(/^Proyecto|^Presentación/.test(k))pj+=c[k].n;else if(['Correo','Llamada','Guardar contacto','LinkedIn'].indexOf(k)>=0)ct+=c[k].n});
+var se=ST.sec,d=ST.dep,a=ST.act,rows=[[R('Profundidad de lectura (scroll)','Reading depth (scroll)'),d>=.8?15:d>=.5?8:0,15],[R('Tiempo activo en la web','Active time on site'),a>=90?15:a>=45?8:0,15],[R('Leyó Trayectoria (15 s o más)','Read Career (15 s+)'),(se.exp||0)>=15?10:0,10],[R('Leyó Proyectos con IA (15 s o más)','Read AI projects (15 s+)'),(se.proyectos||0)>=15?10:0,10],[R('Abrió al menos un proyecto','Opened at least one project'),pj?15:0,15],[R('Acción de contacto (correo, llamada, guardar o LinkedIn)','Contact action (email, call, save or LinkedIn)'),ct?25:0,25],[R('Canal de alto valor (CV PDF, LinkedIn o correo)','High-value channel (CV PDF, LinkedIn or email)'),(O.pdf||/LinkedIn/.test(O.canal)||O.tipo=='Marketing directo')?5:0,5],[R('Visita recurrente','Returning visit'),ST.ret?5:0,5]];
+var sc=rows.reduce(function(s,r){return s+r[1]},0);return{rows:rows,sc:sc,cat:sc>=70?R('ALTA - interés alto','HIGH - strong interest'):sc>=40?R('MEDIA - en evaluación','MEDIUM - evaluating'):R('BAJA - exploración','LOW - exploring')}}
+/* reporte PDF */
+var LD={};function L(u,k){if(window[k])return Promise.resolve();return new Promise(function(r,j){var s=document.createElement('script');s.src=u;s.onload=r;s.onerror=j;document.head.appendChild(s)})}
+function shot(){var y0=scrollY;H.classList.add('cap');scrollTo({top:0,behavior:'instant'});var back=function(){H.classList.remove('cap');scrollTo({top:y0,behavior:'instant'})};
+return html2canvas(document.body,{scale:.5,useCORS:true,logging:false,backgroundColor:'#F6F4EF',scrollX:0,scrollY:0,windowWidth:H.clientWidth}).then(function(c){back();return c},function(e){back();throw e})}
+function pal(){var c=document.createElement('canvas');c.width=1;c.height=256;var g=c.getContext('2d'),gr=g.createLinearGradient(0,0,0,256);gr.addColorStop(0,'#2563eb');gr.addColorStop(.35,'#10b981');gr.addColorStop(.65,'#facc15');gr.addColorStop(1,'#ef4444');g.fillStyle=gr;g.fillRect(0,0,1,256);return g.getImageData(0,0,1,256).data}
+function heat(c){var w=c.width,h=c.height,f=w/H.clientWidth,hc=document.createElement('canvas');hc.width=w;hc.height=h;var hx=hc.getContext('2d');
+ST.pts.forEach(function(p){var x=p[0]*w,y=p[1]*f,r=p[3]*f,g=hx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,'rgba(0,0,0,'+Math.min(.6,p[2]*.16)+')');g.addColorStop(1,'rgba(0,0,0,0)');hx.fillStyle=g;hx.fillRect(x-r,y-r,2*r,2*r)});
+var id=hx.getImageData(0,0,w,h),d=id.data,mx=1,i;for(i=3;i<d.length;i+=4)if(d[i]>mx)mx=d[i];var P=pal();
+for(i=0;i<d.length;i+=4){var a=d[i+3];if(!a)continue;var k=Math.min(255,Math.floor(a/mx*255))*4;d[i]=P[k];d[i+1]=P[k+1];d[i+2]=P[k+2];d[i+3]=Math.min(235,70+Math.pow(a/mx,.6)*190)}
+hx.putImageData(id,0,0);var o=document.createElement('canvas');o.width=w;o.height=h;var ox=o.getContext('2d');ox.drawImage(c,0,0);ox.globalAlpha=.92;ox.drawImage(hc,0,0);return o}
+function build(c){var out=heat(c),w=out.width,h=out.height,jsPDF=window.jspdf.jsPDF,d=new jsPDF({unit:'mm',format:'a4'}),ld=lead(),en=LG=='en',tot=(Date.now()-T0)/1000,when=new Date().toLocaleString(en?'en-US':'es-PE');
+var code='JF-'+new Date().toISOString().slice(2,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+var TIT=R('Reporte de optimización, experimentación, trackeo de pauta, marketing directo, analítica y medición de sesión','Optimization, experimentation, paid media tracking, direct marketing, analytics and session measurement report'),NAME='Jean Franco Moggartoff Herrera - '+R('Especialista en Marketing digital','Digital Marketing Specialist');
+d.setFillColor(11,42,58);d.rect(0,0,210,38,'F');d.setTextColor(246,244,239);d.setFont('helvetica','bold');d.setFontSize(12.5);d.text(d.splitTextToSize(TIT,182),14,12);
+d.setFontSize(9.5);d.setFont('helvetica','normal');d.text(NAME,14,26);d.setFontSize(8);d.setTextColor(46,196,166);d.text(R('Código personalizado: ','Personalized code: ')+code+'   |   '+when,14,33);
+var W=88,C0={x:14,y:46,g:1.6},C1={x:108,y:46,g:5};
+function Hd(c,t){d.setFillColor(46,196,166);d.rect(c.x,c.y,2,5,'F');d.setTextColor(11,42,58);d.setFont('helvetica','bold');d.setFontSize(10);d.text(t,c.x+4,c.y+4);c.y+=9}
+function K(c,a,b,ind){d.setFontSize(7.5);d.setFont('helvetica','normal');var la=d.splitTextToSize(a,ind?37:40);d.setFont('helvetica','bold');var l=d.splitTextToSize(String(b),W-44);d.setFont('helvetica','normal');d.setTextColor(110,125,135);d.text(la,c.x+(ind?3:0),c.y);d.setFont('helvetica','bold');d.setTextColor(20,24,28);d.text(l,c.x+44,c.y);c.y+=Math.max(la.length,l.length)*3.5+(c.g||1.5)}
+function LR(c,a,p,m){d.setFontSize(7.5);d.setFont('helvetica','normal');d.setTextColor(p?20:130,p?24:140,p?28:148);var la=d.splitTextToSize(a,W-16);d.text(la,c.x,c.y);d.setFont('helvetica','bold');if(p)d.setTextColor(20,150,125);d.text('+'+p+' / '+m,c.x+W,c.y,{align:'right'});c.y+=la.length*3.5+(c.g||1.5)}
+var MK0=MK[1];
+/* columna izquierda */
+Hd(C0,R('1. Origen de la sesión','1. Session origin'));K(C0,R('Tipo de tráfico','Traffic type'),O.tipo);K(C0,R('Canal','Channel'),O.canal);K(C0,R('Fuente / medio','Source / medium'),O.fuente+' / '+O.medio);K(C0,R('Campaña','Campaign'),O.camp);K(C0,R('Enlace de origen','Source link'),Q.get('utm_content')||'-');K(C0,R('Sitio de origen','Referring site'),O.ref);K(C0,R('Ingreso desde CV en PDF','Entered from PDF CV'),O.pdf?R('Sí','Yes'):'No');
+K(C0,R('Dispositivo','Device'),(D.mob?R('Móvil','Mobile'):R('Escritorio / web','Desktop / web'))+' - '+D.so+' - '+D.nav);K(C0,R('Pantalla','Screen'),D.vp);K(C0,R('Ubicación aprox.','Approx. location'),ST.geo||R('No disponible','Not available'));K(C0,R('Idioma de la web','Site language'),en?'English':'Español');C0.y+=8;
+Hd(C0,R('2. Métricas de la sesión','2. Session metrics'));K(C0,R('Tiempo en la web','Time on site'),fm(tot));K(C0,R('Tiempo activo','Active time'),fm(ST.act));K(C0,R('Visita','Visit'),ST.ret?R('Recurrente','Returning'):R('Nueva','New'));K(C0,R('Scrolls','Scrolls'),ST.sc);K(C0,R('Profundidad máxima','Max depth'),Math.round(ST.dep*100)+'%');
+var ks=Object.keys(ST.sec).sort(function(a,b){return ST.sec[b]-ST.sec[a]});K(C0,R('Sección favorita','Favorite section'),ks.length?SN[ks[0]][en?1:0]+' ('+fm(ST.sec[ks[0]])+')':'-');K(C0,R('Tiempo por sección','Time per section'),ks.slice(0,5).map(function(k){return SN[k][en?1:0]+' '+fm(ST.sec[k])}).join(' | ')||'-');
+/* columna derecha */
+C0.y+=8;var cr=[],nc=[],tc=0,tn=0;Object.keys(ST.cl).forEach(function(k){var o=ST.cl[k];(o.c?cr:nc).push([k,o.n]);o.c?tc+=o.n:tn+=o.n});cr.sort(function(a,b){return b[1]-a[1]});nc.sort(function(a,b){return b[1]-a[1]});
+Hd(C0,R('3. Clics','3. Clicks'));K(C0,R('Clics críticos','Critical clicks'),tc);cr.slice(0,6).forEach(function(r){K(C0,lc(r[0]),r[1],1)});if(!cr.length)K(C0,'-',R('Sin clics críticos','None'),1);
+K(C0,R('Clics no críticos','Non-critical clicks'),tn);nc.slice(0,5).forEach(function(r){K(C0,lc(r[0]),r[1],1)});
+Hd(C1,R('4. Calidad del lead','4. Lead quality'));d.setFillColor(230,232,235);d.rect(C1.x,C1.y,W,4.5,'F');d.setFillColor(46,196,166);d.rect(C1.x,C1.y,W*ld.sc/100,4.5,'F');d.setFont('helvetica','bold');d.setFontSize(8);d.setTextColor(11,42,58);d.text(ld.sc+'/100  -  '+ld.cat,C1.x+2,C1.y+3.3);C1.y+=8;
+ld.rows.forEach(function(r){LR(C1,r[0],r[1],r[2])});C1.y+=14;
+Hd(C1,R('5. Prueba A/B de esta sesión','5. A/B test for this session'));K(C1,R('Variante','Variant'),V+(V=='A'?R(' - botón ámbar',' - amber button'):R(' - botón menta',' - mint button')));K(C1,R('Mensaje clave','Key message'),MK0);K(C1,R('Texto del botón','Button text'),CTAL);K(C1,R('Resultado','Result'),ST.ctaT!=null?R('Clic a los ','Click after ')+fm(ST.ctaT):R('Sin clic en el botón principal','No click on the main button'));
+/* pagina 2: mapa de calor */
+d.addPage();var y=16;d.setFillColor(46,196,166);d.rect(14,y,2,5,'F');d.setTextColor(11,42,58);d.setFont('helvetica','bold');d.setFontSize(11);d.text(R('Mapa de calor de tu sesión','Heat map of your session'),19,y+4);y+=10;d.setFont('helvetica','normal');d.setFontSize(8.5);d.setTextColor(110,125,135);
+d.text(d.splitTextToSize(R('Captura de la página con tu recorrido de cursor, toques y clics. Las zonas rojas concentran más actividad; las azules, menos. Puntos registrados: '+ST.pts.length+'.','Page capture with your cursor path, taps and clicks. Red areas concentrate more activity; blue, less. Points recorded: '+ST.pts.length+'.'),182),14,y);y+=11;
+var cw=Math.min(60,3*(235*w/h)),sh=Math.ceil(h/3),gap=4,x0=(210-(3*cw+2*gap))/2,ih=sh*cw/w;
+for(var i=0;i<3;i++){var s=document.createElement('canvas');s.width=w;s.height=sh;var sx=s.getContext('2d');sx.fillStyle='#fff';sx.fillRect(0,0,w,sh);sx.drawImage(out,0,i*sh,w,sh,0,0,w,sh);d.addImage(s.toDataURL('image/jpeg',.8),'JPEG',x0+i*(cw+gap),y,cw,ih)}
+y+=ih+11;var Pp=pal();d.setFontSize(6.5);d.setTextColor(110,125,135);d.text(R('Menos actividad','Less activity'),x0,y);for(i=0;i<40;i++){var k=Math.floor(i/39*255)*4;d.setFillColor(Pp[k],Pp[k+1],Pp[k+2]);d.rect(x0+24+i*1.2,y-2.4,1.2,3,'F')}d.text(R('Más actividad','More activity'),x0+24+40*1.2+3,y);y+=13;
+d.setFontSize(6.5);d.setFont('helvetica','normal');d.setTextColor(120,132,140);var ft=[TIT,NAME,R('Código personalizado: ','Personalized code: ')+code,R('Captura tomada el ','Captured on ')+when+' - '+R('Dispositivo: ','Device: ')+(D.mob?R('Móvil','Mobile'):R('Escritorio / web','Desktop / web'))+' ('+D.vp+') - '+R('Origen: ','Source: ')+O.canal];
+ft.forEach(function(t){var ls=d.splitTextToSize(t,182);d.text(ls,x0,y);y+=ls.length*2.9});
+d.save('Reporte-de-sesion-'+code+'.pdf')}
+$('rbtn').onclick=function(){var b=$('rbtn'),m=$('rbm');if(!ST.on){cs.style.display='block';m.textContent=R('Acepta la medición para generar tu reporte.','Accept measurement to generate your report.');return}
+var t0=b.textContent;b.disabled=true;b.textContent=R('Generando…','Generating…');m.textContent='';
+Promise.all([L('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js','jspdf'),L('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js','html2canvas')]).then(shot).then(build).then(function(){m.textContent=R('Reporte descargado.','Report downloaded.')}).catch(function(e){m.textContent=R('No se pudo generar el reporte. Intenta de nuevo.','Could not generate the report. Please try again.');window.__err=String(e&&e.stack||e)}).then(function(){b.disabled=false;b.textContent=t0})};
+window.__ST=ST;
+})();
+TR['Cifras al cierre de septiembre 2026.']='Figures as of the end of September 2026.';
+var DT=document.querySelectorAll('.job details');
+function aut(x){return x.querySelector('summary').getBoundingClientRect().top<innerHeight*.5}
+function dts(){DT.forEach(function(x){if(x.man=='open')return;if(x.man=='closed'){if(!aut(x))x.man=null;return}x.open=aut(x)})}
+DT.forEach(function(x){x.querySelector('summary').addEventListener('click',function(e){e.preventDefault();if(x.open){x.open=false;x.man='closed'}else{x.open=true;x.man='open'}})});
+addEventListener('scroll',dts,{passive:true});addEventListener('resize',dts);dts();
 var bar=document.getElementById('bar'),L=document.querySelectorAll('nav a[href^="#"]');
 addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';var cur='';L.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<140)cur=a.getAttribute('href')});L.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')===cur)})},{passive:true});
 document.getElementById('th').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-mode')==='dark';r.setAttribute('data-mode',d?'light':'dark')};
